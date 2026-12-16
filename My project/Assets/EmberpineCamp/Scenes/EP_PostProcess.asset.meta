@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 142c7a44de6a7314998ad85c8949d79d
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 417562
+  packageName: Emberpine Camp
+  packageVersion: 1.0
+  assetPath: Assets/EmberpineCamp/Scenes/EP_PostProcess.asset
+  uploadId: 1020970
